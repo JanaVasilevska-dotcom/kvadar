@@ -1,0 +1,10 @@
+package Kvadar;
+
+public class Kvadar {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
